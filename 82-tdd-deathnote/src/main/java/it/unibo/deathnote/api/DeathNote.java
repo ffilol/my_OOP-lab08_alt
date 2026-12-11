@@ -88,7 +88,7 @@ public interface DeathNote {
      * @throws NullPointerException if the given name is null.
      */
     void writeName(String name);
-
+    
     /**
      * If the cause of death is written within the next 40 milliseconds of writing the person's
      * name, it will happen.
